@@ -1,0 +1,8 @@
+path: D:/Dut-Anit-UAV(DataSet)/detection_yolo
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: uav

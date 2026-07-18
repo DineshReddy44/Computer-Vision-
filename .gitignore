@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset folders
+detection/
+detection_yolo/
+tracking/
+
+# Outputs and runs
+outputs/
+runs/
+wandb/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# Videos and images generated from predictions
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
